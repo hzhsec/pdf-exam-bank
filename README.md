@@ -16,6 +16,10 @@
 
 说明：本项目当前更适合题号、选项格式比较稳定的题库 PDF。
 
+类似这种:**题目**,**图片**,**答案**,**解析**
+
+![image.png](https://cdn.jsdmirror.com/gh/hzhsec/upload@main/20260503215727929.png)
+
 ## 功能特性
 
 - 上传 PDF 并重新解析题库
