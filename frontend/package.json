@@ -1,0 +1,19 @@
+{
+    "name": "pdf-exam-bank-frontend",
+    "version": "1.0.0",
+    "description": "PDF 题库解析系统前端",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "vue": "^3.3.8",
+        "axios": "^1.6.2",
+        "vue-router": "^4.2.5"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^4.5.0",
+        "vite": "^4.5.0"
+    }
+}

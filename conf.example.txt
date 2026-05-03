@@ -1,0 +1,8 @@
+# 题库系统本地配置
+# 复制为 conf.txt 后使用，或直接首次启动让系统自动生成 conf.txt
+# username/password: 登录账号密码
+# default_pdf: 默认 PDF 路径，可写相对路径或绝对路径
+username=admin
+password=admin123456
+default_pdf=
+
