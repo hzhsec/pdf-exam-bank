@@ -18,7 +18,7 @@
 
 类似这种:**题目**,**图片**,**答案**,**解析**
 
-![image.png](https://cdn.jsdmirror.com/gh/hzhsec/upload@main/20260503215727929.png)
+![image.png](https://raw.githubusercontent.com/hzhsec/upload/main/20260503215727929.png)
 
 ## 功能特性
 
